@@ -1,0 +1,149 @@
+.image-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fdfdfd;
+  overflow: hidden;
+}
+  
+.image-left-panel {
+  background-color: #fff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  width: 20vw;
+  border: 2px solid #f0f0f0;
+  transition: box-shadow 0.2s ease;
+}
+  
+.image-left-panel:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+  
+.image-left-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+  
+.image-left-content h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dropzone {
+  border: 2px dashed #ccc;
+  border-radius: 16px;
+  padding: 3rem 1rem;
+  background: #fafafa;
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+  
+.dropzone:hover {
+  border-color: #999;
+  background: #f3f3f3;
+  color: #222;
+}
+  
+.dropzone p {
+  margin: 0.5rem 0 0;
+  font-weight: 500;
+  color: inherit;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 0.5rem;
+}
+  
+input[type="file"] {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  padding: 6px;
+  width: 100%;
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+  
+.image-btn {
+  background: #6c63ff;
+  color: white;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.2s ease;
+}
+
+.file-name {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+  
+.image-btn:hover {
+  background: #5a52f0;
+  transform: translateY(-1px);
+}
+  
+.image-right-panel {
+  padding: 2rem 4rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #fdfdfd;
+}
+  
+.image-result-box {
+  width: 100%;
+  max-width: 25vw;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+  
+.image-result-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+  
+.image-result-box strong {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+  
+.image-result-box ul, .image-result-box ol {
+  margin-left: 1.25rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+  
+.placeholder {
+  font-style: italic;
+  color: #aaa;
+  font-size: 1.1rem;
+}
+  

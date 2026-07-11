@@ -1,0 +1,177 @@
+.text-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fdfdfd;
+}
+  
+.left-panel {
+    width: 30vw;
+    height: 100vh;
+    background: linear-gradient(to bottom, #f9f9fb, #e8eaf1);
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+    border-right: 1px solid #ddd;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+}
+  
+.left-panel-content {
+    padding: 2rem;
+    border-radius: 16px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+  
+.left-panel h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+  
+.input-group {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+  
+.input-group input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+}
+  
+.input-group button {
+    background: #6c63ff;
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+  
+.input-group button:hover {
+    background: #594fd4;
+    transform: translateY(-1px);
+}
+  
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+  
+.tag {
+    background: #ece9ff;
+    color: #333;
+    padding: 6px 10px;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+  
+.tag button {
+    background: none;
+    border: none;
+    color: #444;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 0;
+}
+  
+.generate-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: auto;
+    transition: 0.2s ease;
+}
+  
+.generate-btn:hover {
+    opacity: 0.9;
+}
+
+.warning-message {
+    color: #e74c3c;
+    background-color: #ffecec;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    border: 1px solid #f5c6cb;
+}
+  
+.right-panel {
+    width: 70vw;
+    padding: 3rem;
+    background: #fdfdfd;
+    align-items: center;
+    justify-content: center;
+}
+  
+.recipe-box {
+    width: 90%;
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+  
+.recipe-box h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #222;
+}
+  
+.recipe-box strong {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+  
+.recipe-box ul, .recipe-box ol {
+    margin-left: 1.25rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    color: #444;
+}
+  
+.placeholder {
+    font-style: italic;
+    color: #aaa;
+    font-size: 1.1rem;
+}
+
+.recipe-image {
+    width: 25%;
+    /* max-height: 5%; */
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 1rem 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  

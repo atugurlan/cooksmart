@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training artifacts and model weights
+checkpoints/
+checkpoint-*/
+wandb/
+runs/
+logs/
+offload/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.h5
+
+# Datasets and generated artifacts
+datasets/
+data/
+*.csv
+*.jsonl
+*.pkl
+*.parquet
+generated/
+results/
+
+# Secrets and local configuration
+*.pem
+*.key
+secrets.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
