@@ -43,11 +43,14 @@ Dish image
 ## Repository structure
 
 ```text
-app/                  React frontend and Flask backend
-research/             Final notebooks for training, evaluation, and pipelines
-docs/thesis.pdf       Full Bachelor's thesis documentation
-docs/presentation.pptx
-docs/demo.mp4         Short application demonstration
+detect_ingredients_from_images/    Qwen-VL ingredient detection notebook
+generate_images_from_recipes/      Stable Diffusion experiments
+generate_recipe_titles/            Flan-T5 title generation notebook
+generate_recipes_by_ingredients/   Mistral recipe generation notebook
+ingredients_extraction_NER/         Custom spaCy NER training
+pipelines/                          Text-input and image-input pipelines
+recipe-app/                         React frontend and Flask backend
+docs/                               Thesis, presentation, and demo
 ```
 
 ## Technologies
@@ -59,7 +62,7 @@ Python, PyTorch, Hugging Face Transformers, PEFT, LoRA, spaCy, Qwen-VL, Stable D
 Requirements: Node.js and npm.
 
 ```bash
-cd app
+cd recipe-app
 npm install
 npm run dev
 ```
@@ -71,7 +74,7 @@ The frontend is served by Vite, normally at `http://localhost:5173`.
 The inference backend requires Python, a CUDA-capable GPU, and local copies of the fine-tuned adapters. Model weights and training checkpoints are intentionally excluded from this repository because of their size.
 
 ```bash
-cd app/backend
+cd recipe-app/backend
 python -m venv .venv
 # Windows: .venv\Scripts\activate
 # Linux/macOS: source .venv/bin/activate
@@ -79,11 +82,11 @@ pip install -r requirements.txt
 python server.py
 ```
 
-Before starting the backend, update the adapter paths in `app/backend/recipe_pipeline.py` or `app/backend/server.py` to match your local model directory.
+Before starting the backend, update the adapter paths in `recipe-app/backend/recipe_pipeline.py` or `recipe-app/backend/server.py` to match your local model directory.
 
 ## Research notebooks
 
-The `research/` directory contains the final notebooks used for:
+The model-specific directories preserve the structure used during thesis development and contain the final notebooks for:
 
 - custom ingredient NER;
 - Mistral recipe generation;
